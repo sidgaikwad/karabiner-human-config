@@ -17,6 +17,12 @@
     "k": "up_arrow",
     "l": "right_arrow",
 
+    // --- Window & space management ---
+    "m": "ctrl up_arrow", // Mission Control
+    "n": "ctrl down_arrow", // App Exposé (all windows of current app)
+    "f": "ctrl cmd f", // toggle fullscreen
+    "grave": "cmd grave", // cycle windows of the frontmost app
+
     // --- System ---
     "spacebar": "cmd spacebar", // Spotlight
     "e": "ctrl cmd spacebar", // emoji & symbols picker
